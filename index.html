@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Nadia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="particleCanvas"></canvas>
+    
+    <div id="loader" class="loader-screen">
+        <div class="loader-content">
+            <h2 class="elegant-text">Loading Memories...</h2>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+        </div>
+    </div>
+
+    <main id="main-content" class="hidden">
+        <section class="hero-section stage-active" id="stage-1">
+            <div class="glass-card entrance-card">
+                <h1 class="hero-title">Happy Birthday, <span class="highlight">Nadia</span></h1>
+                <p class="hero-subtitle italic">A digital masterpiece for a masterpiece of a woman...</p>
+                <div class="gift-container" id="gift-stage" onclick="openGift()">
+                    <div class="gift-box">
+                        <div class="gift-lid"></div>
+                        <div class="gift-ribbon"></div>
+                    </div>
+                    <p class="click-hint">Click the gift to begin</p>
+                </div>
+
+                <div id="surprise-container" class="hidden-element">
+                    <div class="photo-frame">
+                        <img src="mum_salah.jpg" alt="" class="surprise-photo">
+                    </div>
+                    <button class="premium-btn" style="margin-top: 2rem;" onclick="nextStage(2)">Continue the Journey</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="memory-section hidden" id="stage-2">
+            <div class="parallax-container">
+                <div class="memory-card glass-card" data-speed="0.2">
+                    <span class="year">2007</span>
+                    <h3>The Beginning of a Legacy</h3>
+                    <p>When you gave birth to <strong>Salah</strong>, you didn't just give life; you started a world of love.</p>
+                </div>
+                <div class="memory-card glass-card" data-speed="0.5">
+                    <span class="year">2009</span>
+                    <h3>Growing Joy</h3>
+                    <p>The arrival of <strong>Yasser</strong> brought even more light into our lives.</p>
+                </div>
+                <div class="memory-card glass-card" data-speed="0.3">
+                    <span class="year">2019</span>
+                    <h3>Completing the Circle</h3>
+                    <p>And finally, <strong>Yaniss</strong> arrived, making our family whole and beautiful.</p>
+                </div>
+            </div>
+            <button class="premium-btn floating-bottom" onclick="nextStage(3)">A Message for You</button>
+        </section>
+
+        <section class="final-section hidden" id="stage-3">
+            <div class="glass-card final-card">
+                <h2 class="elegant-text">I Love You, Mum</h2>
+                <p class="final-message">Thank you for giving us this life. You are our rock, our heart, and our Queen.</p>
+                <div class="signature">With all our love, always.</div>
+                
+                <div class="post-script">
+                    <p class="arabic-text">la tgoli m3gaz wnsitk hhhh, ra 3 yam dyal lkhdma</p>
+                </div>
+                
+                <button class="premium-btn" onclick="restart()">Relive the Magic</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- GSAP for Ultra-Premium Motion -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
